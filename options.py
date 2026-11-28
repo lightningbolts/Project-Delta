@@ -98,7 +98,7 @@ def generate_single_option_recommendation(ticker, option_type="call"):
 if __name__ == "__main__":
     tickers = ["AAPL", "TSLA", "AMZN", "GOOGL", "MSFT", "NVDA", "PYPL", "ADBE", "NFLX", "INTC", "CSCO", "CMCSA", "PEP", "COST", "TMUS", "AVGO", "TXN", "QCOM", "SBUX"]
     for ticker in tickers:
-        recommendation = generate_single_option_recommendation(ticker, "put")
+        recommendation = generate_single_option_recommendation(ticker, "call")
         print(recommendation)
 
     # ticker = input("Enter the stock ticker symbol: ").upper()

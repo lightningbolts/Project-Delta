@@ -1,0 +1,10 @@
+# The v1 screener: lowest-IV OTM call within $5 of spot, OI >= 100.
+name: screen_v1_calls
+universe: [AAPL, TSLA, AMZN, GOOGL, MSFT, NVDA, PYPL, ADBE, NFLX, INTC,
+           CSCO, CMCSA, PEP, COST, TMUS, AVGO, TXN, QCOM, SBUX]
+vendor: yfinance
+strategy: single   # single | spread
+right: C           # C | P
+max_strike_diff: 5
+min_open_interest: 100
+quote_filter: true  # drop zero-bid, crossed, wide, or sub-intrinsic quotes
