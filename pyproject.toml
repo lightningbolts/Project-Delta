@@ -38,9 +38,14 @@ packages = ["src/delta"]
 [tool.ruff]
 line-length = 100
 target-version = "py312"
+# v1 scripts stay untouched until the port is signed off.
+extend-exclude = ["options.py", "stocks.py"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["delta", "tests"]
 
 [tool.mypy]
 python_version = "3.12"
