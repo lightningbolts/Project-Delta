@@ -18,12 +18,7 @@ def quote_ok(chain: pd.DataFrame, spot: float) -> pd.Series:
     m = (bid + ask) / 2
     intrinsic = (spot - chain["strike"]).where(chain["right"] == "C", chain["strike"] - spot)
     intrinsic = intrinsic.clip(lower=0)
-    return (
-        (bid > 0)
-        & (ask > bid)
-        & ((ask - bid) <= MAX_SPREAD_OF_MID * m)
-        & (m >= intrinsic)
-    )
+    return (bid > 0) & (ask > bid) & ((ask - bid) <= MAX_SPREAD_OF_MID * m) & (m >= intrinsic)
 
 
 def chain_is_usable(chain: pd.DataFrame, spot: float) -> bool:
