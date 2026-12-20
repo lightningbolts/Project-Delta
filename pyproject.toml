@@ -12,6 +12,8 @@ dependencies = [
     "typer>=0.12",
     "yfinance>=0.2.40",
 ]
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 
 [project.scripts]
 delta = "delta.cli:app"

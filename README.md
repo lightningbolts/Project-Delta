@@ -1,5 +1,7 @@
 # Delta
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 A research platform for American options: pricing, screening, backtesting with
 honest costs, and paper trading. It measures whether a strategy beats SPY after
 costs. It is not investment advice.
